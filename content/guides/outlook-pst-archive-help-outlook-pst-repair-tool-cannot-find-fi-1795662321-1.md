@@ -17,7 +17,7 @@ You are in classic Outlook, the archive PST will not open, and the repair tool r
 
 ## Confirm the actual file path
 
-Open File Explorer, paste the archive path from Outlook's account settings into the address bar, and press Enter. If Explorer opens the folder, the file exists and the repair tool is being pointed at the wrong location. If Explorer says the path is unavailable, the PST sits on a disconnected drive or a mapped network share that is offline. Copy the PST to a local folder such as C:\Users\YourName\Documents\Archive, then browse to that copy in the repair tool. The result you want is the tool listing the file and starting a scan; if it still says the file is missing, the selected item is a shortcut or a zero-byte placeholder, not the PST.
+Open File Explorer, paste the archive path from Outlook's account settings into the address bar, and press Enter. If Explorer opens the folder, compare the exact filename and extension with what the repair tool is using. A path that is unavailable does not prove the disk is disconnected; the PST may have been moved, renamed, or stored on an offline network share. Check Outlook's account settings for the original location, then search local drives for the PST. Copy the PST to a local folder such as C:\Users\YourName\Documents\Archive, then browse to that copy in the repair tool. The result you want is the tool listing the file and starting a scan; if it still says the file is missing, the selected item is a shortcut or a zero-byte placeholder, not the PST.
 
 ## Check hidden extensions and permissions
 
@@ -25,14 +25,10 @@ In File Explorer, enable file name extensions. A file named archive.pst.pst or a
 
 ## Verify before repairing
 
-Make a copy of the PST first. Run the repair tool on the copy and confirm it completes a scan. Then open the repaired copy in Outlook via File, Open, Outlook Data File.
+Make a copy of the PST first. Close classic Outlook completely, then run SCANPST on the copy and confirm it completes a scan. Then open the repaired copy in Outlook via File, Open, Outlook Data File. Do not run the repair tool against the only original file.
 
 ## Rollback note
 
-Keep the original PST untouched until the repaired copy opens and shows your folders. If the repair fails, delete the copy and retry with a fresh copy from the original.
+Keep the original PST untouched until the repaired copy opens and shows your folders. If the repair fails, keep the copy for diagnostics and retry with a fresh copy from the original.
 
-If the path is correct and permissions are fine but the tool still fails,
-
-![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before running further repairs.
+If the path is correct and permissions are fine but the tool still fails, include the exact path, filename/extension, Outlook version, error text, and whether the PST is local or on a network share in your request. [Ask for help](/#consult) before running further repairs.
