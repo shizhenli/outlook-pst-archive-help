@@ -24,7 +24,7 @@ test_kicker: HOW WE TEST
 test_heading: Find the failing layer, then prove the fix.
 scope_kicker: SERVICE SCOPE
 scope_heading: What is included
-scope_note: The session covers one agreed device and one verified path. Anything outside the written scope is quoted separately before work starts.
+scope_note: This session covers one classic Outlook profile and one PST copy on one Windows PC, with an agreed folder tree. Additional mailboxes, PSTs, Microsoft 365 administration, or damaged-drive recovery are quoted before starting.
 faq_kicker: FAQ
 faq_heading: Before you book
 consult_heading: Tell us what is happening.
