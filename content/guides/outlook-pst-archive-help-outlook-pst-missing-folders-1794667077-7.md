@@ -1,7 +1,7 @@
 ---
 title: "Why Your PST Export Skips Folders (and How to Recover Them)"
 description: "PST export finishes but expected folders are absent? Diagnose the export scope, folder selection, and profile issues, then verify and recover safely."
-seo_title: "Outlook PST Missing Folders After Export: Targeted Fix"
+seo_title: "Why Your PST Export Skips Folders (and How to Recover Them)"
 seo_description: "PST export finishes but expected folders are absent? Diagnose the export scope, folder selection, and profile issues, then verify and recover safely."
 keywords:
   - "outlook pst missing folders"

@@ -1,7 +1,7 @@
 ---
 title: "Outlook PST Backup While Outlook Is Open: Resolve the Lock Conflict"
 description: "A locked or inconsistent PST backup while Outlook is running? Follow these checks to confirm the conflict, test a safe copy, and recover without data loss."
-seo_title: "Outlook PST Backup While Outlook Open: Fix Lock Conflicts"
+seo_title: "Outlook PST Backup While Outlook Is Open: Resolve the Lock Conflict"
 seo_description: "A locked or inconsistent PST backup while Outlook is running? Follow these checks to confirm the conflict, test a safe copy, and recover without data loss."
 keywords:
   - "outlook pst backup while outlook open"

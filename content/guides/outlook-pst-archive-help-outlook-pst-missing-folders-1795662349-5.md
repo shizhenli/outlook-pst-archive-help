@@ -1,7 +1,7 @@
 ---
 title: "PST Export Completes but Selected Folders Are Missing: Fix the Folder Selection Before You Re-export"
 description: "Export finished but selected folders are absent from the new PST? Check folder selection, subfolder inclusion, and view filters before re-exporting."
-seo_title: "Outlook PST Missing Folders After Export: Targeted Fix"
+seo_title: "PST Export Completes but Selected Folders Are Missing: Fix the Folder Selection Before You Re-export"
 seo_description: "Export finished but selected folders are absent from the new PST? Check folder selection, subfolder inclusion, and view filters before re-exporting."
 keywords:
   - "outlook pst missing folders"

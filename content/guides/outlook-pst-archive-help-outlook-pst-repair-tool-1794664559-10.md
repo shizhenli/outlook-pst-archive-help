@@ -1,7 +1,7 @@
 ---
 title: "Archive PST Won't Open: Diagnose Before You Repair"
 description: "A focused troubleshooting guide for classic Outlook users whose local archive PST will not open, with checks, result interpretation, a verification test, and rollback advice."
-seo_title: "Outlook PST Repair Tool: Fix Archive Cannot Be Opened"
+seo_title: "Archive PST Won't Open: Diagnose Before You Repair"
 seo_description: "A focused troubleshooting guide for classic Outlook users whose local archive PST will not open, with checks, result interpretation, a verification test, and rollback advice."
 keywords:
   - "outlook pst repair tool"

@@ -1,7 +1,7 @@
 ---
 title: "PST Export Finishes Without the Expected Folders: Fixing Missing Inbox Subfolders"
 description: "PST export completes but inbox folders are missing? Check selection scope, folder depth, and view filters, then verify with a test export and recover safely."
-seo_title: "Outlook PST Missing Inbox Folders After Export: Targeted Fix"
+seo_title: "PST Export Finishes Without the Expected Folders: Fixing Missing Inbox Subfolders"
 seo_description: "PST export completes but inbox folders are missing? Check selection scope, folder depth, and view filters, then verify with a test export and recover safely."
 keywords:
   - "outlook pst missing inbox folders"

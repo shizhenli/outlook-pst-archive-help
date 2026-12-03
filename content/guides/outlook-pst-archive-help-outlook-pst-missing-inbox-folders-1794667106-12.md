@@ -1,7 +1,7 @@
 ---
 title: "PST Export Misses Inbox Folders: Check Sync, Views, and Selection Before Re-Export"
 description: "PST export finishes without expected folders? Diagnose missing inbox subfolders in classic Outlook with sync, view, and selection checks, then verify and roll back safely."
-seo_title: "Outlook PST Missing Inbox Folders After Export: Targeted Fix"
+seo_title: "PST Export Misses Inbox Folders: Check Sync, Views, and Selection Before Re-Export"
 seo_description: "PST export finishes without expected folders? Diagnose missing inbox subfolders in classic Outlook with sync, view, and selection checks, then verify and roll back safely."
 keywords:
   - "outlook pst missing inbox folders"

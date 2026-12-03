@@ -1,7 +1,7 @@
 ---
 title: "When the PST Repair Tool Can't Find Your Archive File"
 description: "Outlook says your archive PST cannot be opened or is corrupt, but the repair tool cannot find the file. Check the real path, permissions, and hidden extensions before you repair."
-seo_title: "Outlook PST Repair Tool Cannot Find File: Fix the Path"
+seo_title: "When the PST Repair Tool Can't Find Your Archive File"
 seo_description: "Outlook says your archive PST cannot be opened or is corrupt, but the repair tool cannot find the file. Check the real path, permissions, and hidden extensions before you repair."
 keywords:
   - "outlook pst repair tool cannot find file"

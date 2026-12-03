@@ -1,7 +1,7 @@
 ---
 title: "Outlook PST Repair Tool: Diagnose 'Archive Cannot Be Opened' Before You Repair"
 description: "When Outlook reports your archive PST cannot be opened or is corrupt, run these targeted checks before using any outlook pst repair tool. Restore access safely."
-seo_title: "Outlook PST Repair Tool: Fix Archive Cannot Be Opened"
+seo_title: "Outlook PST Repair Tool: Diagnose 'Archive Cannot Be Opened' Before You Repair"
 seo_description: "When Outlook reports your archive PST cannot be opened or is corrupt, run these targeted checks before using any outlook pst repair tool. Restore access safely."
 keywords:
   - "outlook pst repair tool"

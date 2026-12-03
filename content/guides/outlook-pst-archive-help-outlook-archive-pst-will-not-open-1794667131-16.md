@@ -1,7 +1,7 @@
 ---
 title: "PST Password Prompt Repeats or Blocks Access: A Controlled Diagnosis"
 description: "Stuck at a PST password prompt you cannot pass? Diagnose a repeating or unknown archive password in classic Outlook and restore access without risking the file."
-seo_title: "Outlook Archive PST Will Not Open: Fix the Repeating Password Prompt"
+seo_title: "PST Password Prompt Repeats or Blocks Access: A Controlled Diagnosis"
 seo_description: "Stuck at a PST password prompt you cannot pass? Diagnose a repeating or unknown archive password in classic Outlook and restore access without risking the file."
 keywords:
   - "outlook archive pst will not open"

@@ -1,7 +1,7 @@
 ---
 title: "Outlook Archive PST Will Not Open: When the Password Prompt Blocks Access"
 description: "Stuck at the PST password prompt? Learn how to diagnose a repeating or forgotten password that prevents your Outlook archive from opening, with a safe verification test and rollback steps."
-seo_title: "Outlook Archive PST Will Not Open: Fix the Repeating Password Prompt"
+seo_title: "Outlook Archive PST Will Not Open: When the Password Prompt Blocks Access"
 seo_description: "Stuck at the PST password prompt? Learn how to diagnose a repeating or forgotten password that prevents your Outlook archive from opening, with a safe verification test and rollback steps."
 keywords:
   - "outlook archive pst will not open"
