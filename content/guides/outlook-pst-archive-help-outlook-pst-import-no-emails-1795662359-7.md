@@ -27,8 +27,6 @@ Create a test folder in the target mailbox, then import a single known PST folde
 
 ## Rollback and recovery
 
-Before retrying, export the target mailbox to a backup PST so you can restore its prior state. If the import created duplicate empty folders, delete only those folders after confirming the backup. For persistent cases,
+Before retrying, export the target mailbox to a backup PST so you can restore its prior state. If the import created duplicate empty folders, delete only those folders after confirming the backup. For persistent cases, [ask for help](/#consult) to review the PST and import path safely.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) to review the PST and import path safely.

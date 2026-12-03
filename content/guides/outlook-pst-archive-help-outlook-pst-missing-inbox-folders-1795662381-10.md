@@ -29,8 +29,6 @@ Create a small test folder under Inbox with two messages. Export only that folde
 
 ## Rollback and Recovery
 
-Before retrying, rename the incomplete export PST to keep it as a reference. Do not delete the source PST. If the source is damaged, work from the repaired copy and keep the original untouched. For persistent **outlook pst missing inbox folders** after these checks,
+Before retrying, rename the incomplete export PST to keep it as a reference. Do not delete the source PST. If the source is damaged, work from the repaired copy and keep the original untouched. For persistent **outlook pst missing inbox folders** after these checks, [ask for help](/#consult) with your export settings and Scanpst log.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) with your export settings and Scanpst log.

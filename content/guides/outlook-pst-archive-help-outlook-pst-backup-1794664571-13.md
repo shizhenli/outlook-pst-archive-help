@@ -32,8 +32,6 @@ With Outlook still closed, open the copied PST in Outlook via File > Open & Expo
 
 ## Roll back safely
 
-Keep the original PST untouched until the copy passes the verification test. If the copy fails, delete only the copy, reopen Outlook on the original, and retry the backup with Outlook fully closed. For a controlled diagnosis of a persistently locked file,
+Keep the original PST untouched until the copy passes the verification test. If the copy fails, delete only the copy, reopen Outlook on the original, and retry the backup with Outlook fully closed. For a controlled diagnosis of a persistently locked file, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

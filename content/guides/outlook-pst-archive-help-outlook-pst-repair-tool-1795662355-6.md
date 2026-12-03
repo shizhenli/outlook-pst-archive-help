@@ -31,8 +31,6 @@ After any repair, open the copy in Outlook and check that the folder tree matche
 
 Keep the original PST untouched until the copy opens cleanly. If repair worsens the copy, delete it and return to the original.
 
-If these steps do not resolve it,
+If these steps do not resolve it, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

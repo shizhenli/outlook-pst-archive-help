@@ -29,11 +29,9 @@ Open the copied PST in Outlook via File > Open & Export > Open Outlook Data File
 
 ## Recovery note
 
-If a repair tool or password-removal step fails, delete the working copy and return to the untouched original. Never run repeated repair attempts on the only copy. When the prompt still blocks diagnosis,
+If a repair tool or password-removal step fails, delete the working copy and return to the untouched original. Never run repeated repair attempts on the only copy. When the prompt still blocks diagnosis, [ask for help](/#consult) with the exact prompt text and whether the copy behaved differently.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) with the exact prompt text and whether the copy behaved differently.
 
 ## Expected result
 

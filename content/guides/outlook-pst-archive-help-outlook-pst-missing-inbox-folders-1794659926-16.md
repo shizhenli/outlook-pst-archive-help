@@ -27,8 +27,6 @@ Create a small test folder under Inbox in the source PST, place one message insi
 
 ## Rollback and recovery
 
-Keep the original PST untouched until verification passes; work from a copy. If the export overwrote a prior file, restore it from your backup or the Recycle Bin before retrying. For persistent omissions,
+Keep the original PST untouched until verification passes; work from a copy. If the export overwrote a prior file, restore it from your backup or the Recycle Bin before retrying. For persistent omissions, [ask for help](/#consult) before running repair tools, since repair can alter the source.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before running repair tools, since repair can alter the source.

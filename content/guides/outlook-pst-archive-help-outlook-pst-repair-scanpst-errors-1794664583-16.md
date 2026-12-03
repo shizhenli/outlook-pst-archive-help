@@ -29,8 +29,6 @@ After repair, open the copy in Outlook via File > Open > Outlook Data File. Conf
 
 ## Rollback and recovery
 
-If the repaired copy still won't open, restore your backup and do not overwrite the original. Keep the failed copy for diagnosis. For a guided review of the scan log,
+If the repaired copy still won't open, restore your backup and do not overwrite the original. Keep the failed copy for diagnosis. For a guided review of the scan log, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

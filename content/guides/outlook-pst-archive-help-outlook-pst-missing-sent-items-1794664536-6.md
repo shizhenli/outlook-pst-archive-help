@@ -29,8 +29,6 @@ Create a small test PST and export only Sent Items into it. Open the test file w
 
 ## Rollback and recovery
 
-Keep the original PST untouched until verification passes. If the new file is incomplete, delete it and re-export from the original rather than editing the source. For a guided review of your folder tree,
+Keep the original PST untouched until verification passes. If the new file is incomplete, delete it and re-export from the original rather than editing the source. For a guided review of your folder tree, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

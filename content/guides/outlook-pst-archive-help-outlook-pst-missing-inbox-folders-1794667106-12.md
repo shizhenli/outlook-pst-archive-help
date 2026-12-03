@@ -33,8 +33,6 @@ Open the new PST with File > Open & Export > Open Outlook Data File. Compare the
 
 ## Rollback note
 
-Keep the original PST untouched until verification passes. If folders are still absent, delete only the new PST and re-export; never overwrite the source. For a guided review,
+Keep the original PST untouched until verification passes. If folders are still absent, delete only the new PST and re-export; never overwrite the source. For a guided review, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

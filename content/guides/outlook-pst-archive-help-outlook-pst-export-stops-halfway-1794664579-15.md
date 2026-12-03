@@ -31,8 +31,6 @@ Create a new PST, export only one parent folder with two subfolders, then open t
 
 Keep the original PST untouched and work from a copy. If the controlled test fails, run Scanpst.exe on the copy before retrying, and retain the previous export as a rollback point.
 
-If the folder tree still will not export,
+If the folder tree still will not export, [ask for help](/#consult) with your Outlook version and the exact folders missing.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) with your Outlook version and the exact folders missing.

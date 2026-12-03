@@ -29,8 +29,6 @@ Make a copy of the PST first. After adjusting the limit or converting the file, 
 
 ## Rollback note
 
-Keep the untouched original until the copy opens cleanly. If conversion or limit changes fail, restore the original and use a recovery tool rather than overwriting it. For a controlled next step when the **outlook pst file too large to open** condition persists,
+Keep the untouched original until the copy opens cleanly. If conversion or limit changes fail, restore the original and use a recovery tool rather than overwriting it. For a controlled next step when the **outlook pst file too large to open** condition persists, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ Reopen Outlook, open the new PST, and confirm the expected folders and item coun
 
 ## Rollback note
 
-Keep the original PST untouched until the new archive opens cleanly. If the move fails, restore the original file from its backup location and stop. For a guided review,
+Keep the original PST untouched until the new archive opens cleanly. If the move fails, restore the original file from its backup location and stop. For a guided review, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

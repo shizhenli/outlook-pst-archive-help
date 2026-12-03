@@ -31,8 +31,6 @@ Count the top-level folders in the source and the new PST. They should match for
 
 Do not delete the original archive until verification passes. If the new PST is incomplete, discard it and re-export from the untouched source. Keep a copy of the source PST before any repair attempt.
 
-If the folder tree still will not transfer, this points to a profile-level fault rather than a settings error. For a guided diagnosis of **outlook pst missing folders**,
+If the folder tree still will not transfer, this points to a profile-level fault rather than a settings error. For a guided diagnosis of **outlook pst missing folders**, [ask for help](/#consult) before making further changes.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before making further changes.

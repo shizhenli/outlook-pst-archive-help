@@ -31,8 +31,6 @@ Create a small test PST and export only the inbox plus one subfolder. Open it vi
 
 ## Rollback and recovery
 
-Do not delete the original PST. Rename the incomplete export, keep the source intact, and repeat the export with corrected selections. If folders remain absent, this is the **outlook pst missing inbox folders** pattern that needs a deeper scan before you overwrite anything. For a guided diagnosis,
+Do not delete the original PST. Rename the incomplete export, keep the source intact, and repeat the export with corrected selections. If folders remain absent, this is the **outlook pst missing inbox folders** pattern that needs a deeper scan before you overwrite anything. For a guided diagnosis, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

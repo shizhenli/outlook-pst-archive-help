@@ -33,8 +33,6 @@ Export a single known folder with two subfolders. Open the result and confirm al
 
 ## Rollback note
 
-Keep the original PST untouched and work from a copy until verification passes. If a re-export overwrites a good file, restore the previous PST from your backup before retrying. For a guided review,
+Keep the original PST untouched and work from a copy until verification passes. If a re-export overwrites a good file, restore the previous PST from your backup before retrying. For a guided review, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ Send yourself a test message, confirm it appears in the destination folder, then
 
 ## Rollback and recovery
 
-Before retrying, export the current destination folder to a backup PST so no existing mail is overwritten. If the source PST proves damaged, stop importing and repair it first. For a guided diagnosis of your specific file,
+Before retrying, export the current destination folder to a backup PST so no existing mail is overwritten. If the source PST proves damaged, stop importing and repair it first. For a guided diagnosis of your specific file, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

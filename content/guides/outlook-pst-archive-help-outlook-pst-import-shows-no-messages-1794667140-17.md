@@ -33,8 +33,6 @@ Send yourself a test message, then import a single small folder from the same PS
 
 ## Rollback note
 
-Before retrying, export the current target folder to a new PST so any partial import can be removed without losing existing mail. If results stay inconsistent,
+Before retrying, export the current target folder to a new PST so any partial import can be removed without losing existing mail. If results stay inconsistent, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

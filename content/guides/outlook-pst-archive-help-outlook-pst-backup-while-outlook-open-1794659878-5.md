@@ -29,10 +29,8 @@ Open the copied PST in Outlook using File, Open & Export, Open Outlook Data File
 
 ## Rollback note
 
-If a backup attempt left a suspect copy, keep the original PST and remove only the bad copy. Do not run repair tools on the original until you have a verified second copy. For a controlled diagnosis of your specific archive,
+If a backup attempt left a suspect copy, keep the original PST and remove only the bad copy. Do not run repair tools on the original until you have a verified second copy. For a controlled diagnosis of your specific archive, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).
 
 For a reliable **outlook pst backup while outlook open**, close Outlook first, confirm no outlook.exe remains, then copy and verify the file size before trusting the backup.

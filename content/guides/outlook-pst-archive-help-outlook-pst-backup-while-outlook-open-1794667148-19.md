@@ -30,8 +30,6 @@ Close Outlook, run your backup, then open the backup copy in Outlook via File > 
 ## Rollback note
 If the backup copy is already inconsistent, do not overwrite your original PST. Keep the original untouched, delete the bad copy, and repeat the closed-Outlook backup. If the original shows errors, stop and seek diagnosis before further writes.
 
-If the lock persists after these checks,
+If the lock persists after these checks, [ask for help](/#consult) before trying more aggressive tools.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before trying more aggressive tools.

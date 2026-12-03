@@ -31,8 +31,6 @@ Create a small test PST with only one parent folder and its subfolders. Export i
 
 Keep the original PST untouched until the new export is verified. If the test export also loses folders, do not delete or overwrite the source; work from a copy.
 
-If these checks do not restore the expected folder tree,
+If these checks do not restore the expected folder tree, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

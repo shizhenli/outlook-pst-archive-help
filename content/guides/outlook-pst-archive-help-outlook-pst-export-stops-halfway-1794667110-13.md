@@ -29,8 +29,6 @@ Create a small test PST and export one parent folder with two subfolders. Open t
 
 ## Rollback and recovery
 
-Keep the original PST untouched until the new export is verified. If the new PST is incomplete, delete only the new file and restore from your backup copy before trying again. For a guided diagnosis of your specific folder tree,
+Keep the original PST untouched until the new export is verified. If the new PST is incomplete, delete only the new file and restore from your backup copy before trying again. For a guided diagnosis of your specific folder tree, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

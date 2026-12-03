@@ -29,8 +29,6 @@ Create a temporary subfolder under Sent Items in the source PST, move one messag
 
 ## Rollback and Recovery
 
-Do not overwrite the original PST. Keep the incomplete export as a reference, then repair the source with Scanpst.exe before repeating the export. If the folder tree remains incomplete,
+Do not overwrite the original PST. Keep the incomplete export as a reference, then repair the source with Scanpst.exe before repeating the export. If the folder tree remains incomplete, [ask for help](/#consult) before making further changes.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before making further changes.

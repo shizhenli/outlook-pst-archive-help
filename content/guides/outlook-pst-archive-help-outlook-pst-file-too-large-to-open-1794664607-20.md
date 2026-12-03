@@ -29,8 +29,6 @@ Make a copy of the PST in a folder with ample free space. Try opening the copy i
 
 ## Rollback and recovery
 
-Keep the original untouched until you have a working copy. If scanpst reports errors it cannot fix, stop and preserve the file. For a confirmed **outlook pst file too large to open** situation, archive older mail into a new PST before retrying, and keep a backup of every step. If the file still will not open,
+Keep the original untouched until you have a working copy. If scanpst reports errors it cannot fix, stop and preserve the file. For a confirmed **outlook pst file too large to open** situation, archive older mail into a new PST before retrying, and keep a backup of every step. If the file still will not open, [ask for help](/#consult) before running further repairs.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before running further repairs.

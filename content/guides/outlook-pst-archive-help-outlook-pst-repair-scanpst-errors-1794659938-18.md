@@ -29,8 +29,6 @@ Reopen Outlook, attempt to open the archive, and check that at least one known f
 
 ## Rollback and recovery
 
-Keep the original PST untouched until verification passes. If repair worsens access, restore the original copy and use a backup. For persistent errors,
+Keep the original PST untouched until verification passes. If repair worsens access, restore the original copy and use a backup. For persistent errors, [ask for help](/#consult) before running further repairs.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before running further repairs.

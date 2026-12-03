@@ -31,8 +31,6 @@ Do not cut and paste the PST. Instead, copy it to a local drive with enough free
 
 After copying, open the copied PST in Outlook. If it opens, the original location or move method was the problem. If it still refuses, the file itself is at the limit and needs splitting or repair.
 
-If these steps don't resolve it,
+If these steps don't resolve it, [ask for help](/#consult) before deleting or overwriting anything. Keep the original PST untouched until you have a verified working copy—that is your recovery path if a repair or split goes wrong. Remember, an **outlook pst file too large** error is often just a size threshold, not permanent data loss.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before deleting or overwriting anything. Keep the original PST untouched until you have a verified working copy—that is your recovery path if a repair or split goes wrong. Remember, an **outlook pst file too large** error is often just a size threshold, not permanent data loss.

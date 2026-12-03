@@ -29,8 +29,6 @@ Reopen Outlook and confirm your folders and recent mail are present. Then open t
 
 ## Rollback and recovery
 
-Keep the original PST untouched until the backup verifies. If the backup is corrupt, discard it rather than overwriting the source. If Outlook reports the profile PST as damaged after the attempt, restore from your last known-good copy before making further changes. For a guided diagnosis,
+Keep the original PST untouched until the backup verifies. If the backup is corrupt, discard it rather than overwriting the source. If Outlook reports the profile PST as damaged after the attempt, restore from your last known-good copy before making further changes. For a guided diagnosis, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

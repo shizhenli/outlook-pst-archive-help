@@ -31,8 +31,6 @@ Create a small test folder with one subfolder and two messages, export just that
 
 Keep the original PST untouched and work on a copy. If the new export is incomplete, delete only the new PST and repeat from the copy; never overwrite the source archive.
 
-If the folder tree still will not export correctly,
+If the folder tree still will not export correctly, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

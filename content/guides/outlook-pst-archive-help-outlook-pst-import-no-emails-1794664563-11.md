@@ -31,8 +31,6 @@ Create a test folder in the target mailbox, import a small PST containing one kn
 
 ## Rollback and Recovery
 
-Before retrying, export the current mailbox to a backup PST so you can restore its state. Keep the original PST unchanged. If the test import fails, run Scanpst.exe on a copy of the PST, then repeat the test. For persistent cases where **outlook pst import no emails** despite these checks,
+Before retrying, export the current mailbox to a backup PST so you can restore its state. Keep the original PST unchanged. If the test import fails, run Scanpst.exe on a copy of the PST, then repeat the test. For persistent cases where **outlook pst import no emails** despite these checks, [ask for help](/#consult) before making further changes.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before making further changes.

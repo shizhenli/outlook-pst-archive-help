@@ -25,11 +25,9 @@ Create a test message in the source Sent Items folder, then repeat the export us
 
 ## Repair and recover
 
-Before repairing, copy the original PST to a safe location as a rollback point. Run Scanpst.exe against the source file, then re-export. If the folder still fails to appear, restore from that backup rather than overwriting the original. For persistent cases,
+Before repairing, copy the original PST to a safe location as a rollback point. Run Scanpst.exe against the source file, then re-export. If the folder still fails to appear, restore from that backup rather than overwriting the original. For persistent cases, [ask for help](/#consult) to diagnose the folder structure safely.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) to diagnose the folder structure safely.
 
 ## Prevent recurrence
 

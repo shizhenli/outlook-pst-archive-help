@@ -31,8 +31,6 @@ Create a small test PST by exporting just one parent folder with all its subfold
 
 Do not delete your original PST or archive until the new file is verified. If the export overwrote a previous file, restore it from your backup or the Recycle Bin before retrying. Keep the partial PST renamed as a reference.
 
-If the checks above do not restore the expected folders,
+If the checks above do not restore the expected folders, [ask for help](/#consult) before making further changes.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before making further changes.

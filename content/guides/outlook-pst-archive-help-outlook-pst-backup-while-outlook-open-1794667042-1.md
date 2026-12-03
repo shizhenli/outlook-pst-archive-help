@@ -29,8 +29,6 @@ Create a fresh folder on the same drive. With Outlook fully closed, copy the PST
 
 ## Rollback and recovery
 
-Keep the original PST untouched until the verification passes. If the verified copy fails, restore from your previous known-good backup and repeat the closed-Outlook copy. Do not overwrite the original during troubleshooting. For a controlled diagnosis of a persistent **outlook pst backup while outlook open** conflict,
+Keep the original PST untouched until the verification passes. If the verified copy fails, restore from your previous known-good backup and repeat the closed-Outlook copy. Do not overwrite the original during troubleshooting. For a controlled diagnosis of a persistent **outlook pst backup while outlook open** conflict, [ask for help](/#consult) before making further changes.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before making further changes.

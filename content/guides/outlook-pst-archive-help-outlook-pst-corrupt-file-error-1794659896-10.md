@@ -27,8 +27,6 @@ Reopen Outlook and open the archive folder. Confirm you can expand the folder tr
 
 ## Rollback note
 
-If repair changes the file and the archive still will not open, restore the backup scanpst created before trying anything else. For a guided diagnosis of your specific PST,
+If repair changes the file and the archive still will not open, restore the backup scanpst created before trying anything else. For a guided diagnosis of your specific PST, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

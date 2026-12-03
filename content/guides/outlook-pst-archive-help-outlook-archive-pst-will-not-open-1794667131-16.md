@@ -31,8 +31,6 @@ After re-adding the PST, open the archive folder tree and confirm at least one k
 
 Before changing profiles, copy the PST to a safe location. If the new profile cannot open it, restore the original profile and keep the copy untouched rather than running repair tools on the only file.
 
-If the prompt still repeats after these checks,
+If the prompt still repeats after these checks, [ask for help](/#consult) before attempting password removal, since a wrong tool can corrupt the archive.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before attempting password removal, since a wrong tool can corrupt the archive.

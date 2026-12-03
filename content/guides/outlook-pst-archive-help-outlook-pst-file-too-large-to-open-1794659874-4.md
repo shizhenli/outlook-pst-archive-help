@@ -29,8 +29,6 @@ Copy the PST to a local drive with enough free space, then try opening the copy 
 
 ## Rollback and recovery
 
-Do not delete the original. Keep a untouched copy before any repair or split attempt. If a repair tool alters the file and Outlook still refuses it, restore the copy and reassess the format before retrying. For a guided diagnosis,
+Do not delete the original. Keep a untouched copy before any repair or split attempt. If a repair tool alters the file and Outlook still refuses it, restore the copy and reassess the format before retrying. For a guided diagnosis, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

@@ -29,8 +29,6 @@ With Outlook closed, copy the PST to a test folder, then reopen Outlook and conf
 
 ## Roll back safely
 
-If the copied PST fails to open or shows missing items, discard it and keep the original archive untouched. Do not overwrite the source. Re-run the **outlook pst backup** only after Outlook is fully closed, and verify the new copy before relying on it. If the conflict persists,
+If the copied PST fails to open or shows missing items, discard it and keep the original archive untouched. Do not overwrite the source. Re-run the **outlook pst backup** only after Outlook is fully closed, and verify the new copy before relying on it. If the conflict persists, [ask for help](/#consult) before making further changes.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before making further changes.

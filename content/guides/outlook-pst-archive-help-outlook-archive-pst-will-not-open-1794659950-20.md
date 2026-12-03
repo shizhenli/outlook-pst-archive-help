@@ -25,10 +25,8 @@ Make a copy of the PST file in File Explorer before changing anything. Then crea
 
 ## Recover access and roll back safely
 
-If the copy still prompts, do not keep guessing passwords; repeated attempts can lock the file further. Use a PST password recovery utility on the copy only, then reopen it in the new profile. If recovery fails, restore the original PST from your backup and repeat the copy test. Keep the untouched original until the archive opens reliably. For a guided diagnosis of why your **outlook archive pst will not open**,
+If the copy still prompts, do not keep guessing passwords; repeated attempts can lock the file further. Use a PST password recovery utility on the copy only, then reopen it in the new profile. If recovery fails, restore the original PST from your backup and repeat the copy test. Keep the untouched original until the archive opens reliably. For a guided diagnosis of why your **outlook archive pst will not open**, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).
 
 Once the copy opens without a prompt, reconnect the original PST in your main profile and confirm the folder tree loads before deleting any copies.

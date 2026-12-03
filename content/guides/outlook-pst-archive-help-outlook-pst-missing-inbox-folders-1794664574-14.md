@@ -27,8 +27,6 @@ Create a test subfolder under Inbox in the source PST, place one message inside,
 
 ## Rollback and recovery
 
-Keep the original PST untouched and work from a copy. Before any repair, duplicate the file and store it separately. If a repair tool alters the source unexpectedly, restore the copy and re-run the diagnosis. For a guided review of your folder tree,
+Keep the original PST untouched and work from a copy. Before any repair, duplicate the file and store it separately. If a repair tool alters the source unexpectedly, restore the copy and re-run the diagnosis. For a guided review of your folder tree, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

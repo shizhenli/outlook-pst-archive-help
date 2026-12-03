@@ -29,8 +29,6 @@ Create a test folder in the destination mailbox, import a single known subfolder
 
 ## Rollback and recovery
 
-Before retrying, export the current destination mailbox to a backup PST so you can undo duplicate imports. If the test import also fails, run Scanpst.exe on a copy of the source PST, then import from the repaired copy. Keep the original untouched until the messages appear. For a guided diagnosis,
+Before retrying, export the current destination mailbox to a backup PST so you can undo duplicate imports. If the test import also fails, run Scanpst.exe on a copy of the source PST, then import from the repaired copy. Keep the original untouched until the messages appear. For a guided diagnosis, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

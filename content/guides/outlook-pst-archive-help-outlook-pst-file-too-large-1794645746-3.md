@@ -29,8 +29,6 @@ After any adjustment, reopen Outlook and attempt to open the archive folder. A s
 
 ## Rollback and recovery
 
-Before changing anything, make a copy of the PST and keep it untouched. If a repair or move fails, restore that copy and recheck the size. Do not delete the original until the verification test passes. For a guided diagnosis of your specific file,
+Before changing anything, make a copy of the PST and keep it untouched. If a repair or move fails, restore that copy and recheck the size. Do not delete the original until the verification test passes. For a guided diagnosis of your specific file, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

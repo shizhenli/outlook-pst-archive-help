@@ -31,8 +31,6 @@ If you must copy the raw file, schedule it during Outlook's closed hours or use 
 
 After any backup, open the copy in Outlook via File > Open & Export > Open Outlook Data File. Confirm key folders and recent emails are present. If the copy fails to open, delete it and restore from your last known-good backup. Keep the original PST untouched until verification passes.
 
-If the conflict persists or the PST shows errors,
+If the conflict persists or the PST shows errors, [ask for help](/#consult) before making further changes.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) before making further changes.

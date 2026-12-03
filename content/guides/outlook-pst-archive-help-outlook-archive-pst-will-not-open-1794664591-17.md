@@ -31,8 +31,6 @@ Close Outlook. Locate scanpst.exe (usually in Program Files\Microsoft Office\roo
 
 Before any repair, copy the PST to a safe location. If a step makes things worse, restore that copy.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult) for a guided recovery.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) for a guided recovery.

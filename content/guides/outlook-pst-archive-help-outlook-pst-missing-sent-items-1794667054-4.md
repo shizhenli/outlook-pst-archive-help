@@ -33,8 +33,6 @@ Send one test message, wait for it to appear in Sent Items, then export only tha
 
 ## Rollback and recovery
 
-Keep the original PST untouched and work on a copy. If the re-export still omits Sent Items, do not delete the source; rename the new PST and retry from the copy. For a guided diagnosis,
+Keep the original PST untouched and work on a copy. If the re-export still omits Sent Items, do not delete the source; rename the new PST and retry from the copy. For a guided diagnosis, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).

@@ -31,10 +31,8 @@ Open the new PST with File > Open & Export > Open Outlook Data File. Expand the 
 
 Keep the original archive untouched until verification passes. If the new PST is wrong, delete only the newly created file, not the source, and repeat the export with a clean selection.
 
-For a controlled diagnosis of your folder tree,
+For a controlled diagnosis of your folder tree, [ask for help](/#consult).
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult).
 
 When you need **outlook pst export selected folders only**, verify each child checkbox and clear filters before exporting again.

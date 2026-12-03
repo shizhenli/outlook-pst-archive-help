@@ -31,8 +31,6 @@ Make a copy of the PST in the same folder, then open the copy in Outlook. If the
 
 Before any repair or password-removal attempt, keep the original PST untouched and work only on a copy. If a tool or procedure fails, delete the copy and return to the original; your archive remains intact.
 
-If the prompt still blocks access after these checks,
+If the prompt still blocks access after these checks, [ask for help](/#consult) with the exact prompt behavior and whether the copy also prompts.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) with the exact prompt behavior and whether the copy also prompts.

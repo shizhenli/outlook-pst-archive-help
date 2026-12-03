@@ -25,8 +25,6 @@ Do not keep guessing inside Outlook. Use a controlled test: make a copy of the P
 
 ## Verification and Rollback
 
-After clearing read-only or moving the file locally, reopen Outlook and access the archive. Success means the prompt appears once, accepts the password, and the folder tree loads. If the prompt still repeats, stop and preserve the original PST before any further changes. Keep a backup copy; do not delete or overwrite the original until access is restored. For persistent password rejection,
+After clearing read-only or moving the file locally, reopen Outlook and access the archive. Success means the prompt appears once, accepts the password, and the folder tree loads. If the prompt still repeats, stop and preserve the original PST before any further changes. Keep a backup copy; do not delete or overwrite the original until access is restored. For persistent password rejection, [ask for help](/#consult) to diagnose the protected file safely.
 
 ![Outlook folder tree beside a PST archive verification checklist](/images/service-detail-960.webp "Outlook PST folder and attachment check")
-
-[Ask for help](/#consult) to diagnose the protected file safely.
