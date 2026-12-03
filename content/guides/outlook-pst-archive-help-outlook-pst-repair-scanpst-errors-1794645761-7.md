@@ -1,7 +1,7 @@
 ---
 title: "Fix 'Archive Cannot Be Opened' with ScanPST: A Controlled Diagnosis"
 description: "Troubleshoot 'archive cannot be opened' in classic Outlook using ScanPST. Step-by-step checks, exact result interpretation, verification test, and rollback note."
-seo_title: "Outlook PST Repair ScanPST Errors: Fix Archive Won't Open"
+seo_title: "Outlook ScanPST: Fix 'Archive Cannot Be Opened' Error"
 seo_description: "Troubleshoot 'archive cannot be opened' in classic Outlook using ScanPST. Step-by-step checks, exact result interpretation, verification test, and rollback note."
 keywords:
   - "outlook pst repair scanpst errors"

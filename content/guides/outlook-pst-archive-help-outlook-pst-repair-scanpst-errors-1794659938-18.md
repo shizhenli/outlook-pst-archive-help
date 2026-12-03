@@ -1,7 +1,7 @@
 ---
 title: "Outlook PST Repair Scanpst Errors: When the Archive Still Won't Open"
 description: "Stuck with an archive PST that won't open after ScanPST? Learn targeted checks, exact error interpretation, and a verification test to restore access safely."
-seo_title: "Outlook PST Repair Scanpst Errors: Fix Archive Won't Open"
+seo_title: "Outlook PST Repair ScanPST: When the Archive Still Won't Open"
 seo_description: "Stuck with an archive PST that won't open after ScanPST? Learn targeted checks, exact error interpretation, and a verification test to restore access safely."
 keywords:
   - "outlook pst repair scanpst errors"
