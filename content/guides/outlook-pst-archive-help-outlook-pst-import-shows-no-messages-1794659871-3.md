@@ -1,13 +1,13 @@
 ---
 title: "Outlook PST Import Shows No Messages: Empty Import Triage"
 description: "Trace why an Outlook PST import finishes with an empty folder tree: check filters, archive scope, file type, and profile state before repairing."
-seo_title: "Outlook PST Import Shows No Messages: Empty Import Triage Checklist"
+seo_title: "Outlook PST Import Shows No Messages: Empty Import Fix"
 seo_description: "Trace why an Outlook PST import finishes with an empty folder tree: check filters, archive scope, file type, and profile state before repairing."
 keywords:
   - "outlook pst import shows no messages"
 date: "2026-11-16T08:03:18+08:00"
 publishDate: "2026-11-16T08:03:18+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Email Archive"
